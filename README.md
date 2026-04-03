@@ -86,8 +86,10 @@ GITHUB_TOKEN=ghp_your_token_here
 ### 5. Run the server
 
 ```bash
-uvicorn app.main:app --reload
+uvicorn app.main:app --reload --port 8000
 ```
+
+> If you get a `ModuleNotFoundError: No module named 'app'`, make sure you are running the command from inside the `github-connector/` directory.
 
 The API will be available at `http://localhost:8000`
 
